@@ -51,7 +51,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
     - Media coverage: [MIT Technology Review](https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/), [The Christian Science Monitor](https://proof.csmonitor.com/Business/2026/1007/ai-agents-security-gaps-report), [Reuters](https://www.reuters.com/commentary/breakingviews/oxford-summit-rings-alarm-corporate-ai-2026-10-19)
 - <a class="paper" href="https://arxiv.org/abs/2410.23252">Evaluating Cultural and Social Awareness of LLM Web Agents</a>
    - H Qiu, AR Fabbri, D Agarwal, KH Huang, Tan, N Peng, CS Wu
-   - _NAACL 2025_
+   - _Findings of NAACL 2025_
    - Also appeared in: _SoCal NLP Symposium 2024_ and _NAACL 2025 Cross-Cultural Considerations in NLP Workshop_
 - <a class="paper" href="https://arxiv.org/abs/2312.04712">Error Discovery By Clustering Influence Embeddings</a>
    - F Wang, J Adebayo, Tan, D Garcia-Olano, N Kokhlikyan
