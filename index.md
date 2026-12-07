@@ -46,7 +46,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
 <h4>Publications</h4>
 - <a class="paper" href="https://arxiv.org/abs/2606.25108">The Clinician’s Veto: Navigating Trust, Liability, and Uncertainty in Autonomous AI Prescribing</a>
     - E LaRocco, Tan, A Subbaswamy, A Andrews, A Taylor, C Gaskin, C Agarwal
-    - _AAI 2027 Special Track on AI for Social Impact_
+    - _AAAI 2027 Special Track on AI for Social Impact_
 - <a class="paper" href="papers/PAI_observability-gap-in-ai-agents.pdf">The Observability Gap in AI Agents: What to Fix Before Agents Scale</a>
    - M Srikumar, E Mibuari, C Leibowicz, B Blili-Hamelin, K Klyman, D Leininger, K Hall, XH Lu, S McGregor, V Nguyen, A Oueslati, A Sanka, J Stanley, B Stroebl, Tan, S Thandavarayan
    - _Partnership on AI Whitepaper_
