@@ -35,7 +35,7 @@ keywords: Sarah Tan, Cornell, Statistics, interpretability, causal inference
    - _NIPS 2016 Causal Inference Workshop_
 - <a class="paper" href="https://www.samsi.info/wp-content/uploads/2016/08/IMSM16_report.pdf">Positive Unlabeled Learning for Anomaly Detection in Nut Allergies Protein Microarray Data</a>
    - FB Darku, S He, MA Hossain, S Ren, Tan, I Trejo-Lorenzo
-   - [IMSM 2016](https://www.samsi.info/programs-and-activities/2016-2017-education-and-outreach-programs-and-workshops/2016-industrial-mathstat-modeling-workshop-for-graduate-students-july-17-27-2016/) technical report
+   - IMSM 2016 [technical report](https://shftan.github.io/papers/IMSM2016Rho_Report.pdf), [slides](https://shftan.github.io/papers/IMSM2016Rho_Slides.pdf)
    - Press releases: [SAMSI](https://www.samsi.info/imsm-2016-prepares-graduate-students-real-world-research/), [Rho, Inc](http://resources.rhoworld.com/blog/rho-participates-in-innovative-graduate-student-workshop-for-6th-consecutive-year)
 - <span class="paper">Proximity Score Matching: Locally Adaptive Matching for Causal Inference</span>
    - Tan, D Miller, J Savage
