@@ -43,15 +43,11 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
 
 <div class="row-fluid" id="publications"><h3>Publications and Preprints</h3>
 </div>
-<h4>Publications</h4>
+            
+<h4>Academic Publications</h4>
 - <a class="paper" href="https://arxiv.org/abs/2606.25108">The Clinician’s Veto: Navigating Trust, Liability, and Uncertainty in Autonomous AI Prescribing</a>
     - E LaRocco, Tan, A Subbaswamy, A Andrews, A Taylor, C Gaskin, C Agarwal
     - _AAAI 2027 Special Track on AI for Social Impact_
-- <a class="paper" href="papers/PAI_observability-gap-in-ai-agents.pdf">The Observability Gap in AI Agents: What to Fix Before Agents Scale</a>
-   - M Srikumar, E Mibuari, C Leibowicz, B Blili-Hamelin, K Klyman, D Leininger, K Hall, XH Lu, S McGregor, V Nguyen, A Oueslati, A Sanka, J Stanley, B Stroebl, Tan, S Thandavarayan
-   - _Partnership on AI Whitepaper_
-    - Also appeared in: _NeurIPS 2026 Foundations of Agentic Systems Theory Workshop_. Included in UN internal daily briefing on AI.
-    - Media coverage: [MIT Technology Review](https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/), [The Christian Science Monitor](https://proof.csmonitor.com/Business/2026/1007/ai-agents-security-gaps-report), [Reuters](https://www.reuters.com/commentary/breakingviews/oxford-summit-rings-alarm-corporate-ai-2026-10-19)
 - <a class="paper" href="https://arxiv.org/abs/2410.23252">Evaluating Cultural and Social Awareness of LLM Web Agents</a>
    - H Qiu, AR Fabbri, D Agarwal, KH Huang, Tan, N Peng, CS Wu
    - _Findings of NAACL 2025_
@@ -107,6 +103,25 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
    - Media coverage: [The Guardian](https://www.theguardian.com/environment/2015/sep/02/gasland-hbo-documentary-fracking-opposition), [The Atlantic](https://www.theatlantic.com/entertainment/archive/2017/02/a-common-theme-for-this-years-oscar-nominated-documentaries/517638/), [Pacific Standard](https://psmag.com/environment/a-fracking-effective-film)
    - Press releases: [University of Iowa](http://www.newswise.com/articles/the-power-of-film), [Harmony Institute](https://harmonylabs.org/gasland)
 
+<h4>Whitepapers and Blog Posts</h4>
+- <a class="paper" href="papers/PAI_observability-gap-in-ai-agents.pdf">The Observability Gap in AI Agents: What to Fix Before Agents Scale</a>
+   - M Srikumar, E Mibuari, C Leibowicz, B Blili-Hamelin, K Klyman, D Leininger, K Hall, XH Lu, S McGregor, V Nguyen, A Oueslati, A Sanka, J Stanley, B Stroebl, Tan, S Thandavarayan
+   - _Partnership on AI Whitepaper_
+    - Also appeared in: _NeurIPS 2026 Foundations of Agentic Systems Theory Workshop_. Included in UN internal daily briefing on AI.
+    - Media coverage: [MIT Technology Review](https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/), [The Christian Science Monitor](https://proof.csmonitor.com/Business/2026/1007/ai-agents-security-gaps-report), [Reuters](https://www.reuters.com/commentary/breakingviews/oxford-summit-rings-alarm-corporate-ai-2026-10-19)
+
+- <a class="paper" href="https://www.salesforce.com/blog/red-teaming-xgen-text-generation-model-for-safety/">Red Teaming xGen Text-Generation Model for Safety</a>
+   - Tan, CS Wu, B Risher
+    - Salesforce 360 Blog
+
+- <a class="paper" href="https://www.salesforce.com/blog/ethical-hacking-practices-build-trust/">Ethical Hacking Practices Prove Successful in Building Trusted AI Products</a>
+   - O Lugo, Tan
+    - Salesforce 360 Blog
+ 
+- <a class="paper" href="https://dssgfellowship.org/2014/08/27/defining-the-undefinable-measuring-the-unmeasurable/">Defining the Undefinable, Measuring the Unmeasurable</a>
+   - S Abraham, J Lockhart, Tan, R Turner, YJ Kim
+  - Data Science for Social Good Blog
+    
 <h4>Patents</h4>
 - <span class="paper">Large language model (LLM) benchmark for customer relationship management (CRM)</span>
    - SR Joty, L Tu, P Wang, B Legrand, S Tan, CO Donnell, J Bowen
