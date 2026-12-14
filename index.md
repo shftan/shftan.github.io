@@ -94,21 +94,21 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
 - <a class="paper" href="https://www.sciencedirect.com/science/article/pii/S1755436516300755">A Bayesian Evidence Synthesis Approach to Estimate Disease Prevalence in Hard-To-Reach Populations: Hepatitis C in New York City</a>
    - Tan, S Makela, D Heller, K Konty, S Balter, T Zheng, J Stark
    - _Epidemics_ 2018
-   - Presented to NYC Health Commissioner. Talk at [NDRI](http://www.ndri.org) 
+   - Presented to NYC Health Commissioner. Talk at NDRI
    - <a class="resource" href="https://www.sciencedirect.com/science/article/pii/S1755436516300755?via%3Dihub#sec0190">Code</a>
 - <a class="paper" href="http://journals.sagepub.com/doi/abs/10.1177/0003122415598534">"No Fracking Way!" Documentary Film, Discursive Opportunity, and Local Opposition against Hydraulic Fracturing in the United States, 2010 to 2013</a>
    - I Vasi, E Walker, JS Johnson, Tan 
    - _American Sociological Review_ 2015
-   - <span class="highlight">2 Best Paper Awards</span> from American Sociological Association's [CITAMS](https://citams.org/citasa-awards) and [CBSM](http://cbsm-asa.org/awards) sections 
+   - <span class="highlight">2 Best Paper Awards</span> from American Sociological Association's [CITAMS](https://citams.org/citasa-awards) and [CBSM](https://cbsmorg.wordpress.com/) sections
    - Media coverage: [The Guardian](https://www.theguardian.com/environment/2015/sep/02/gasland-hbo-documentary-fracking-opposition), [The Atlantic](https://www.theatlantic.com/entertainment/archive/2017/02/a-common-theme-for-this-years-oscar-nominated-documentaries/517638/), [Pacific Standard](https://psmag.com/environment/a-fracking-effective-film)
-   - Press releases: [University of Iowa](http://www.newswise.com/articles/the-power-of-film), [Harmony Institute](https://harmonylabs.org/gasland)
+   - Press releases: [University of Iowa](http://www.newswise.com/articles/the-power-of-film), Harmony Institute
 
 <h4>Whitepapers and Blog Posts</h4>
 - <a class="paper" href="papers/PAI_observability-gap-in-ai-agents.pdf">The Observability Gap in AI Agents: What to Fix Before Agents Scale</a>
    - M Srikumar, E Mibuari, C Leibowicz, B Blili-Hamelin, K Klyman, D Leininger, K Hall, XH Lu, S McGregor, V Nguyen, A Oueslati, A Sanka, J Stanley, B Stroebl, Tan, S Thandavarayan
    - _Partnership on AI Whitepaper_
     - Also appeared in: _NeurIPS 2026 Foundations of Agentic Systems Theory Workshop_. Included in UN internal daily briefing on AI.
-    - Media coverage: [MIT Technology Review](https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/), [The Christian Science Monitor](https://proof.csmonitor.com/Business/2026/1007/ai-agents-security-gaps-report), [Reuters](https://www.reuters.com/commentary/breakingviews/oxford-summit-rings-alarm-corporate-ai-2026-10-19)
+    - Media coverage: [MIT Technology Review](https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/), [The Christian Science Monitor](https://www.csmonitor.com/Business/2026/1007/ai-agents-security-gaps-report), [Reuters](https://www.reuters.com/commentary/breakingviews/oxford-summit-rings-alarm-corporate-ai-2026-10-19)
 
 - <a class="paper" href="https://www.salesforce.com/blog/red-teaming-xgen-text-generation-model-for-safety/">Red Teaming xGen Text-Generation Model for Safety</a>
    - Tan, CS Wu, B Risher
@@ -154,7 +154,7 @@ For older publications and workshop papers, click <a class="paper" href="olderpu
 <div class="row-fluid" id="code"><h3>Code & Data</h3>
 </div>
 - [Code](https://github.com/shftan/tree_ensemble_distance) for gradient boosted trees distance proposed in [tree space prototypes paper](https://arxiv.org/abs/1611.07115)
-- R package [surfin: (Statistical Inference for Random Forests)](http://shftan.github.io/surfin/)
+- R package [surfin: (Statistical Inference for Random Forests)](/surfin/)
 - [Data and code](https://github.com/shftan/auditblackbox) for [distilling black-box risk scores paper](https://arxiv.org/abs/1710.06169)
 
 <div class="row-fluid" id="service"><h3>Service</h3>
