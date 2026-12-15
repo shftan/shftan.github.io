@@ -109,7 +109,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
 - <a class="paper" href="papers/PAI_observability-gap-in-ai-agents.pdf">The Observability Gap in AI Agents: What to Fix Before Agents Scale</a>
    - M Srikumar, E Mibuari, C Leibowicz, B Blili-Hamelin, K Klyman, D Leininger, K Hall, XH Lu, S McGregor, V Nguyen, A Oueslati, A Sanka, J Stanley, B Stroebl, Tan, S Thandavarayan
    - _Partnership on AI Whitepaper_
-    - A version titled “The Observability Gap in Multi-Agent AI Systems” was presented at the _[NeurIPS 2026 Foundations of Agentic Systems Theory Workshop](https://fast-workshop.github.io/)_.
+    - A version titled “The Observability Gap in Multi-Agent AI Systems” was presented at the _NeurIPS 2026 Foundations of Agentic Systems Theory Workshop_.
     - Featured in the UN’s internal daily briefing on AI.
     - Media coverage: [MIT Technology Review](https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/), [The Christian Science Monitor](https://www.csmonitor.com/Business/2026/1007/ai-agents-security-gaps-report), [Reuters](https://www.reuters.com/commentary/breakingviews/oxford-summit-rings-alarm-corporate-ai-2026-10-19)
 
@@ -137,7 +137,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
 - <span class="paper">Systems and methods for neural network based language models of forecast explanation</span>
    - T Aksu, C Liu, A Saha, Tan, C Xiong, D Sahoo
    - U.S. patent application [US20250384241A1](https://patents.google.com/patent/US20250384241A1/en)
-   - Underlying research (arXiv preprint only) — [XForecast: Evaluating Natural Language Explanations for Time Series Forecasting](https://arxiv.org/abs/2410.14180)
+   - Underlying research (arXiv preprint) — [XForecast: Evaluating Natural Language Explanations for Time Series Forecasting](https://arxiv.org/abs/2410.14180)
   
 <h4>Preprints</h4>
 - <a class="paper" href="https://arxiv.org/abs/2606.12918">MAStrike: Shapley-Guided Collusive Red-Teaming on Multi-Agent Systems</a>
