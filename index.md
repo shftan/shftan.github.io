@@ -107,7 +107,8 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
 - <a class="paper" href="papers/PAI_observability-gap-in-ai-agents.pdf">The Observability Gap in AI Agents: What to Fix Before Agents Scale</a>
    - M Srikumar, E Mibuari, C Leibowicz, B Blili-Hamelin, K Klyman, D Leininger, K Hall, XH Lu, S McGregor, V Nguyen, A Oueslati, A Sanka, J Stanley, B Stroebl, Tan, S Thandavarayan
    - _Partnership on AI Whitepaper_
-    - Also appeared in: _NeurIPS 2026 Foundations of Agentic Systems Theory Workshop_. Included in UN internal daily briefing on AI.
+    - A version titled “The Observability Gap in Multi-Agent AI Systems” was presented at the _[NeurIPS 2026 Foundations of Agentic Systems Theory Workshop](https://fast-workshop.github.io/)_.
+    - Featured in the UN’s internal daily briefing on AI.
     - Media coverage: [MIT Technology Review](https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/), [The Christian Science Monitor](https://www.csmonitor.com/Business/2026/1007/ai-agents-security-gaps-report), [Reuters](https://www.reuters.com/commentary/breakingviews/oxford-summit-rings-alarm-corporate-ai-2026-10-19)
 
 - <a class="paper" href="https://www.salesforce.com/blog/red-teaming-xgen-text-generation-model-for-safety/">Red Teaming xGen Text-Generation Model for Safety</a>
