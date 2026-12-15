@@ -137,7 +137,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
 - <span class="paper">Systems and methods for neural network based language models of forecast explanation</span>
    - T Aksu, C Liu, A Saha, Tan, C Xiong, D Sahoo
    - U.S. patent application [US20250384241A1](https://patents.google.com/patent/US20250384241A1/en)
-   - [Preprint](https://arxiv.org/abs/2410.14180)
+   - [XForecast: Evaluating Natural Language Explanations for Time Series Forecasting](https://arxiv.org/abs/2410.14180)
   
 <h4>Preprints</h4>
 - <a class="paper" href="https://arxiv.org/abs/2606.12918">MAStrike: Shapley-Guided Collusive Red-Teaming on Multi-Agent Systems</a>
