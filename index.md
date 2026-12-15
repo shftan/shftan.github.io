@@ -56,6 +56,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
    - F Wang, J Adebayo, Tan, D Garcia-Olano, N Kokhlikyan
    - _NeurIPS 2023_
    - Also appeared in: _ICLR 2023 Pitfalls of limited data and computation for Trustworthy ML Workshop_ (<span class="highlight">Oral</span>)
+   - [ICLR workshop oral video](https://slideslive.com/39000383/error-discovery-by-clustering-influence-embeddings-oral) · [NeurIPS poster video](https://slideslive.com/39009963/error-discovery-by-clustering-influence-embeddings)
 - <a class="paper" href="https://arxiv.org/abs/2304.11749">Missing Values and Imputation in Healthcare Data: Can Interpretable Machine Learning Help?</a>
    - Z Chen, Tan, U Chajewska, C Rudin, R Caruana
    - _CHIL 2023_
@@ -70,6 +71,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
 - <a class="paper" href="https://arxiv.org/abs/2006.06466">How Interpretable and Trustworthy are GAMs?</a>
    - CH Chang, Tan, B Lengerich, A Goldenberg, R Caruana
    - _KDD 2021_
+   - [KDD presentation video](https://www.youtube.com/watch?v=u5fCXNcRVak)
 - <a class="paper" href="https://arxiv.org/abs/2002.01111">Do I Look Like a Criminal? Examining the Impact of Racial Information on Human Judgement</a>
    - K Mallari, K Inkpen, P Johns, Tan, D Ramesh, E Kamar
    - _CHI 2020_
@@ -81,6 +83,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
 - <a class="paper" href="http://proceedings.mlr.press/v108/lengerich20a/lengerich20a.pdf">Purifying Interaction Effects with the Functional ANOVA: An Efficient Algorithm for Recovering Identifiable Additive Models</a>
    - B Lengerich, Tan, CH Chang, G Hooker, R Caruana
    - _AISTATS 2020_
+   - [AISTATS presentation video](https://slideslive.com/38930168/purifying-interaction-effects-with-functional-anova)
 - <a class="paper" href="https://arxiv.org/abs/1810.09092">Axiomatic Interpretability for Multiclass Additive Models</a>
    - X Zhang, Tan, P Koch, Y Lou, U Chajewska, R Caruana
    - _KDD 2019_ (<span class="highlight">Oral</span>)
@@ -89,6 +92,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
    - Tan, R Caruana, G Hooker, Y Lou
    - _AIES 2018_ (<span class="highlight">Oral</span>)
    - Also appeared in: _NIPS 2017 Interpretability Symposium_ (<span class="highlight">Spotlight</span>), _NIPS 2017 Transparent Machine Learning in Safety Critical Environments Workshop_ (<span class="highlight">Spotlight</span>)
+   - [NIPS 2017 spotlight video](https://www.youtube.com/watch?v=p9vdQUxQOzg) (full session, second talk)
    - Media coverage: [MIT Technology Review](https://www.technologyreview.com/s/609338/new-research-aims-to-solve-the-problem-of-ai-bias-in-black-box-algorithms/), [Politico](https://www.politico.com/agenda/story/2018/02/07/algorithmic-bias-software-recommendations-000631), [Futurism](https://futurism.com/ai-bias-black-box/), [WorkFlow](https://www.servicenow.com/workflow/algorithmic-audit.html) 
    - <a class="resource" href="https://github.com/shftan/auditblackbox">Code and data</a>
 - <a class="paper" href="https://www.sciencedirect.com/science/article/pii/S1755436516300755">A Bayesian Evidence Synthesis Approach to Estimate Disease Prevalence in Hard-To-Reach Populations: Hepatitis C in New York City</a>
