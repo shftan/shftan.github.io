@@ -118,7 +118,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
     - Salesforce 360 Blog
 
 - <a class="paper" href="https://www.salesforce.com/blog/ethical-hacking-practices-build-trust/">Ethical Hacking Practices Prove Successful in Building Trusted AI Products</a>
-   - O Lugo, Tan
+   - H Cha, O Lugo, Tan
     - Salesforce 360 Blog
  
 - <a class="paper" href="https://dssgfellowship.org/2014/08/27/defining-the-undefinable-measuring-the-unmeasurable/">Defining the Undefinable, Measuring the Unmeasurable</a>
