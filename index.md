@@ -127,8 +127,12 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
     
 <h4>Patents</h4>
 - <span class="paper">Large language model (LLM) benchmark for customer relationship management (CRM)</span>
-   - SR Joty, L Tu, P Wang, B Legrand, Tan, CO Donnell, J Bowen
-   - [Patent application](https://patents.google.com/patent/US20260228750A1/en)
+   - SR Joty, L Tu, P Wang, B Legrand, Tan, C O'Donnell, J Bowen
+   - U.S. patent applications [US20260228750A1](https://patents.google.com/patent/US20260228750A1/en) and [US20260228446A1](https://patents.google.com/patent/US20260228446A1/en)
+
+- <span class="paper">Large language model (LLM) benchmarks for artificial intelligent (AI) agents use cases in a customer relationship management (CRM) environment</span>
+   - SR Joty, L Tu, P Wang, B Legrand, Tan, J Bowen, C O'Donnell
+   - U.S. patent application [US20260228103A1](https://patents.google.com/patent/US20260228103A1/en)
 
 - <span class="paper">Systems and methods for neural network based language models of forecast explanation</span>
    - T Aksu, C Liu, A Saha, Tan, C Xiong, D Sahoo
