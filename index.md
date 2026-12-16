@@ -171,6 +171,6 @@ For older publications and workshop papers, click <a class="paper" href="olderpu
 - Area Chair for NeurIPS 2025-2026, FAccT 2023-2026, CHIL 2024-2026, ICML 2026, ICLR 2027, Machine Learning for Health Symposium 2020-2023
 - Senior Program Committee Member for AAAI 2027
 - Reviewer for AISTATS, WWW, JAIR, Nature, Machine Learning, TMLR, TPAMI, TIST, Journal of Biomedical and Health Informatics
-- US AI Safety Institute Consortium (AISIC) Capability Evaluations working group 2024, Immediate Challenges in Model Safety for Near-Deployment Systems task force 2024-2025
-- NIST AI Consortium AI Testing, Evaluation, Verification and Validation Zero Draft task group 2026
-- Partnership on AI Agents Monitoring working group and AI Safety steering committee 2026 
+- Member of US AI Safety Institute Consortium (AISIC) Capability Evaluations working group 2024, Immediate Challenges in Model Safety for Near-Deployment Systems task force 2024-2025
+- Member of NIST AI Consortium AI Testing, Evaluation, Verification and Validation Zero Draft task group 2026
+- Member of Partnership on AI Agents Monitoring working group and AI Safety steering committee 2026 
