@@ -173,4 +173,4 @@ For older publications and workshop papers, click <a class="paper" href="olderpu
 - Reviewer for AISTATS, WWW, JAIR, Nature, Machine Learning, TMLR, TPAMI, TIST, Journal of Biomedical and Health Informatics
 - US AI Safety Institute Consortium (AISIC) Capability Evaluations working group 2024, Immediate Challenges in Model Safety for Near-Deployment Systems task force 2024-2025
 - NIST AI Consortium AI Testing, Evaluation, Verification and Validation Zero Draft task group 2026
-- Partnership on AI Agents Monitoring working group 2026 and AI safety steering committee, 2026 
+- Partnership on AI Agents Monitoring working group and AI Safety steering committee 2026 
