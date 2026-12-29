@@ -144,7 +144,7 @@ For other news, click <a class="paper" href="oldernews.html">here</a>.
     - C Xu, Z Chen, J Zhang, F Lecue, A Kothari, Tan, W Guo, B Li
     - Under review
 - <a class="paper" href="https://arxiv.org/abs/2611.11266">ErosionBench: Probing Alignment Decay in Enterprise Multi-Agent Systems</a>
-   - R Bharathwaj, A Prabhakar, R Ram, A Kothari, Tan, H Wang, S Savarese
+   - R Bharathwaj, A Prabhakar, R Ram, A Kothari, Tan, S Savarese, H Wang
     - Under review 
     - Also appeared in: _EMNLP 2026 Research on Agent Language Models Workshop_
 - <a class="paper" href="https://arxiv.org/abs/2506.04305">Enduring Disparities in the Workplace: A Pilot Study in the AI Community</a>
